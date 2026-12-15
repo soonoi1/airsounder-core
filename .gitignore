@@ -1,0 +1,11 @@
+*.egg-info/
+build/
+dist/
+__pycache__/
+*.pyc
+*.wav
+*.pcm
+*.log
+.env*
+.venv/
+.DS_Store
